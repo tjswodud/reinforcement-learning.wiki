@@ -1,1 +1,1 @@
-# Log
+study log for reinforcement learning
